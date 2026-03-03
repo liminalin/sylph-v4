@@ -1,0 +1,3 @@
+script_key = "free"
+
+loadstring(game:HttpGet("https://api.getpolsec.com/scripts/hosted/21207e8975d3e52393ef12ca54190abd498060e033ceac3bc75d8c102efb961e.lua"))()
